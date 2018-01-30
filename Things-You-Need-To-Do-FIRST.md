@@ -1,6 +1,6 @@
 Please get all following things ready for start
 ## 1. Project Management Tools
-1. Git Tool: [Bitbucket](https://bitbucket.org/) Setup an account
+1. Git Tool: [Github](https://github.com/) Setup an account
 2. Agile/Scrum Tool: [Trello](https://trello.com/) Download client for any OS for your convenient
 3. WIKI: Embedded in Bitbucket. Markdown client [HERE](https://typora.io/) in case you need to edit locally
 4. Git Client: [SourceTree](https://www.sourcetreeapp.com/). Hook it up to your Bitbucket account and clone the repo to your machine.
