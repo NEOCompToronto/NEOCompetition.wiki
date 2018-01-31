@@ -18,5 +18,9 @@ If necessary:
 1. Go over blockchain mechanism as a nutshell from any internet post
 2. Go over blockchain tech in tech's POV from Ethereum's [whitepaper](https://github.com/ethereum/wiki/wiki/White-Paper), chapter 1.
 
+## 3. Setup Environment
+1. We are using Windows/VisualStudio/C# to develop our smart contract. Please follow the official document [HERE](http://docs.neo.org/en-us/sc/getting-started-csharp.html) to setup the environment. 
+2. If you failed to publish neo-compiler for any error, please refer to this [POST](https://github.com/neo-project/neo-compiler/issues/90), copy neon.dll to fix it.
+
 
 TBD...
