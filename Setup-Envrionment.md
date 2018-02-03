@@ -4,6 +4,6 @@
 
 
 ### FAQ
-**Neo-compiler error publishing neon project**
+1. **Neo-compiler error publishing neon project**
 
 Please refer [HERE](https://github.com/neo-project/neo-compiler/issues/90)
