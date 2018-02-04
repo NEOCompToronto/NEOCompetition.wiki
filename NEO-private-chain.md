@@ -39,7 +39,7 @@ for more details please refer to http://docs.neo.org/zh-cn/node/private-chain.ht
 for more details please refer to http://docs.neo.org/zh-cn/node/private-chain.html
 
 # Use our current NEO private chain
-replace the protocol.json of your local neo-gui installation with the following content:
+1. replace the protocol.json of your local neo-gui installation with the following content:
 ```
 {
   "ProtocolConfiguration": {
@@ -67,8 +67,8 @@ replace the protocol.json of your local neo-gui installation with the following 
 }
 ```
 
-start neo gui, check height and connected info at its bottom left corner. Within seconds you should see nonzero connection, within 10 minutes heights should start to increase.  
-create your wallet and send me the public key I'll send over some NEO.  
+2. start neo gui, check height and connected info at its bottom left corner. Within seconds you should see nonzero connection, within 10 minutes heights should start to increase.  
+3. create your wallet and send me the public key I'll send over some NEO.  
   
   
 Any problem please contact Matthew.
