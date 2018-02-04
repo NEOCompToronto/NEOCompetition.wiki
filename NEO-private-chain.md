@@ -1,6 +1,6 @@
 # Procedures to setup NEO private chain
 
-If one is interested in trying out his own private chain, please read on. Or to use our currently running private chain as is, please go to [To use our current NEO private chain](#To-use-our-current-running-neo-private-chain). 
+If one is interested in trying out his own private chain, please read on. Or to use our currently running private chain as is, please go to [Use our current NEO private chain](#use-our-current-neo-private-chain). 
 
 ### 1. Setup 4 Windows 10 VMs in Azure
 
@@ -47,9 +47,10 @@ for more details please refer to http://docs.neo.org/zh-cn/node/private-chain.ht
 
 for more details please refer to http://docs.neo.org/zh-cn/node/private-chain.html
 
-# To use our current NEO private chain
+# Use our current NEO private chain
 
-replace the protocol.json of your local neo-gui installation.
+replace the protocol.json of your local neo-gui installation with the following content:
+
 
 start neo gui, check height and connected info at its bottom left corner. Within seconds you should see nonzero connection, within 10 minutes heights should start to increase.
 
