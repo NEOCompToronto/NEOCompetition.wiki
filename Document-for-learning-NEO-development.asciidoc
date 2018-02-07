@@ -1,0 +1,4 @@
+
+Here is a link which include some information for development
+
+https://github.com/NewEconoLab/Docs/blob/master/study/study.md
