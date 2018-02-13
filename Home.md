@@ -10,4 +10,5 @@ Welcome to the NEOCompetition wiki!
 4. Community Resource [LINK](https://github.com/NEOCompToronto/NEOCompetition/wiki/Community-Resource)
 
 5. Challenges Of IoT&BlockChain [LINK](https://github.com/NEOCompToronto/NEOCompetition/wiki/Challenges-of-IoT---Blockchain)
+
 TBD...
