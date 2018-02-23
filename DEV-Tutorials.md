@@ -1,0 +1,2 @@
+1. C# API to call NEO. [LINK](https://github.com/Relfos/neo-lux)
+2. ICO smart contract [LINK](https://medium.com/proof-of-working/how-to-build-an-ico-on-neo-with-the-nex-ico-smart-contract-template-1beac1ff0afd)
