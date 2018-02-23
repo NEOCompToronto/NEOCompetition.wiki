@@ -11,4 +11,6 @@ Welcome to the NEOCompetition wiki!
 
 5. Challenges Of IoT&BlockChain [LINK](https://github.com/NEOCompToronto/NEOCompetition/wiki/Challenges-of-IoT---Blockchain)
 
+6. DEV Tutorials. [LINK](https://github.com/NEOCompToronto/NEOCompetition/wiki/DEV-Tutorials)
+
 TBD...
